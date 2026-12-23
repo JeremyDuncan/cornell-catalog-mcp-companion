@@ -1,6 +1,6 @@
-# Ask the Cornell Catalog, for Mac
+# Cornell Catalog MCP Companion
 
-A native Mac app for asking the Cornell University Library catalog questions, answered by **your own
+The code for **Ask the Cornell Catalog**, a native Mac app for asking the Cornell University Library catalog questions, answered by **your own
 Claude Code or Codex** through the catalog's MCP tools.
 
 <img src="docs/screenshots/chat.png" width="760" alt="An answer listing which Toni Morrison novels are on the shelf, in tables with links to records">
@@ -157,7 +157,7 @@ Skip this if you already use Xcode on this Mac.
 Get a copy of this project, go to its folder in Terminal, and run:
 
 ```sh
-cd path/to/macos-catalog-mcp
+cd path/to/cornell-catalog-mcp-companion
 ./run.sh
 ```
 
