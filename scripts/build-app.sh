@@ -31,7 +31,7 @@ BUILD=(swift build -c release --product CatalogApp --arch arm64 --arch x86_64)
 rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 cp "$("${BUILD[@]}" --show-bin-path)/CatalogApp" "$APP/Contents/MacOS/"
-cp Resources/AppIcon.icns Resources/*.svg "$APP/Contents/Resources/"
+cp Resources/AppIcon.icns Resources/*.svg Resources/cornell-insignia.png "$APP/Contents/Resources/"
 cp Resources/Info.plist "$APP/Contents/Info.plist"
 plutil -replace CFBundleShortVersionString -string "$VERSION" "$APP/Contents/Info.plist"
 plutil -replace CFBundleVersion -string "$(date +%Y%m%d%H%M)" "$APP/Contents/Info.plist"

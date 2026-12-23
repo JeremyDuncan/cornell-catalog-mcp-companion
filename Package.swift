@@ -4,7 +4,7 @@ import PackageDescription
 let settings: [SwiftSetting] = [.swiftLanguageMode(.v5), .enableUpcomingFeature("BareSlashRegexLiterals")]
 
 let package = Package(
-    name: "CatalogMCP",
+    name: "CornellCatalogMCPCompanion",
     platforms: [.macOS(.v14)],
     targets: [
         // Everything that isn't UI: running the AI agents, the MCP check, Markdown, exports, history

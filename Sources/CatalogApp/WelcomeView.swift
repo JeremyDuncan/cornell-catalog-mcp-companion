@@ -1,6 +1,25 @@
 import CatalogCore
 import SwiftUI
 
+/// The Cornell insignia, in Cornell red. The picture itself is white, so it's used for its shape only.
+struct CornellInsignia: View {
+    var size: CGFloat
+
+    var body: some View {
+        if let image = Self.image {
+            Image(nsImage: image)
+                .resizable()
+                .interpolation(.high)
+                .renderingMode(.template)
+                .foregroundStyle(Color.cornellRed)
+                .frame(width: size, height: size)
+                .accessibilityLabel("Cornell University insignia")
+        }
+    }
+
+    private static let image = Bundle.main.url(forResource: "cornell-insignia", withExtension: "png").flatMap(NSImage.init(contentsOf:))
+}
+
 /// The first thing a new user sees: where is the catalog's MCP server? The rest of the app opens once it answers.
 struct WelcomeView: View {
     @Environment(AppModel.self) private var model
@@ -13,7 +32,7 @@ struct WelcomeView: View {
 
     var body: some View {
         VStack(spacing: 18) {
-            Image(systemName: "books.vertical.fill").font(.system(size: 46)).foregroundStyle(Color.cornellRed).accessibilityHidden(true)
+            CornellInsignia(size: 84)
             Text("Welcome to \(AppModel.title)").font(.title.bold())
             Text("To start, enter the address of the library catalog’s MCP server. If you don’t have it, ask whoever gave you this app.")
                 .foregroundStyle(.secondary)

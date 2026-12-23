@@ -103,12 +103,18 @@ struct MainView: View {
             }
         }
         .safeAreaInset(edge: .top) {
-            Button { model.newChat() } label: {
-                Label("New Chat", systemImage: "square.and.pencil").fontWeight(.semibold).frame(maxWidth: .infinity)
+            VStack(alignment: .leading, spacing: 10) {
+                HStack(spacing: 8) {
+                    CornellInsignia(size: 40)
+                    Text(AppModel.title).font(.headline).lineLimit(2).fixedSize(horizontal: false, vertical: true)
+                }
+                Button { model.newChat() } label: {
+                    Label("New Chat", systemImage: "square.and.pencil").fontWeight(.semibold).frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.borderedProminent)
+                .controlSize(.large)
+                .help("Start a new chat (⌘N)")
             }
-            .buttonStyle(.borderedProminent)
-            .controlSize(.large)
-            .help("Start a new chat (⌘N)")
             .padding(.horizontal, 10).padding(.vertical, 6)
         }
         .searchable(text: $search, placement: .sidebar, prompt: "Search conversations")
