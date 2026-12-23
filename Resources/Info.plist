@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key><string>Ask the Cornell Catalog</string>
+	<key>CFBundleDisplayName</key><string>Ask the Cornell Catalog</string>
+	<key>CFBundleIdentifier</key><string>edu.cornell.library.catalog-mcp</string>
+	<key>CFBundleExecutable</key><string>CatalogApp</string>
+	<key>CFBundleIconFile</key><string>AppIcon</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleShortVersionString</key><string>0.0.0</string>
+	<key>CFBundleVersion</key><string>0</string>
+	<key>LSMinimumSystemVersion</key><string>14.0</string>
+	<key>LSApplicationCategoryType</key><string>public.app-category.reference</string>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>NSPrincipalClass</key><string>NSApplication</string>
+	<key>NSServices</key>
+	<array>
+		<dict>
+			<key>NSMenuItem</key><dict><key>default</key><string>Find at Cornell</string></dict>
+			<key>NSMessage</key><string>findAtCornell</string>
+			<key>NSPortName</key><string>AskTheCornellCatalog</string>
+			<key>NSSendTypes</key><array><string>public.utf8-plain-text</string></array>
+			<key>NSRequiredContext</key><dict/>
+			<key>NSTimeout</key><string>20000</string>
+		</dict>
+	</array>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key><true/>
+	</dict>
+</dict>
+</plist>
