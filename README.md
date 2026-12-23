@@ -60,7 +60,7 @@ company's own installer and sign-in. You need only one of them.
 
 - **Cite**: any record as APA, MLA or Chicago. The app formats these from the catalog record; the AI has no part in it.
 
-  <img src="docs/screenshots/cite.png" width="760" alt="One record cited in APA, MLA and Chicago style">
+  <img src="docs/screenshots/cite.png" width="900" alt="One record cited in APA, MLA and Chicago style">
 
 - **Browse the Shelf**: what sits beside a book, in call number order, as covers, spines or a list. Choose what to look in
   (author, title, subject, call number, or any of them), or click *Shelf* beside a record. *Browse Left* and *Browse Right* (or scrolling) go on in
